@@ -138,6 +138,21 @@ mvn spring-boot:run
 This video demonstrates authentication, role-based access, and product CRUD operations.
 Watch Project Demo: https://drive.google.com/file/d/15CM57iIWxs8YgfLHfUF4yD5_pgLqCBKk/view?usp=sharing
 
+## 📸 Screenshots
+
+### 🔐 Login Page
+<img width="1002" height="861" alt="image" src="https://github.com/user-attachments/assets/02175f0d-3753-41d4-a95c-8d9b40f79901" />
+
+### 📦 Products Dashboard
+<img width="1911" height="490" alt="Screenshot 2026-04-17 200641" src="https://github.com/user-attachments/assets/21e3304e-0ce7-4bc2-9fca-4792db87bbc0" />
+
+<img width="1917" height="400" alt="Screenshot 2026-04-17 200651" src="https://github.com/user-attachments/assets/f3d11cf6-91d6-486f-83fa-af63f3507060" />
+
+### 📄 Swagger API Documentation
+<img width="1914" height="1071" alt="Screenshot 2026-04-17 200544" src="https://github.com/user-attachments/assets/a8696f9d-c69f-4b3e-aacf-4c340896a7e7" />
+
+<img width="1919" height="1079" alt="Screenshot 2026-04-17 200610" src="https://github.com/user-attachments/assets/f1efd420-b5b5-45f7-a389-9333a97b5b89" />
+
 ## 👨‍💻 Author
 
 Vimlesh Singh
